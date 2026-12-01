@@ -1,0 +1,27 @@
+{
+	"name": "Other",
+	"description": "Start blank and write the voice, the cautions and the article mix yourself.",
+	"tone": "",
+	"point_of_view": "we_you",
+	"reading_level": "general",
+	"article_types": [
+		"how_to",
+		"guide",
+		"list",
+		"faq"
+	],
+	"words": [
+		1000,
+		2000
+	],
+	"links": [
+		2,
+		6
+	],
+	"sources_min": 2,
+	"review_mode": "approve",
+	"review_locked": false,
+	"ai_line": false,
+	"cautions": [],
+	"ideas": ""
+}

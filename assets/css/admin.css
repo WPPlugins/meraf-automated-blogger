@@ -1,0 +1,1118 @@
+/*
+ * MERAF Automated Blogger: Posts → Automated Blogger, and its approval page.
+ *
+ * Fields are WordPress's own settings tables (.form-table), as QRSVP's
+ * screens and WordPress's Settings use: WordPress styles them, and stacks
+ * them on a phone. This file adds only the cards, lists and boxes around
+ * them.
+ *
+ * Text colours, measured (WCAG 2, 16 Nov 2026): on white, #1d2327 15.89:1,
+ * #50575e 7.33:1, #007017 6.31:1, #b32d2e 6.30:1; #1d2327 on #f0f0f1
+ * 13.95:1, on #fcf9e8 15.02:1, on #f6f7f7 14.80:1, on #fcf0f1 14.28:1;
+ * #50575e on #f0f0f1 6.43:1, on #f6f7f7 6.83:1, on #fcf9e8 6.93:1;
+ * #007017 on #edfaef 5.86:1; #b32d2e on #fcf0f1 5.67:1.
+ */
+
+/* `hidden` loses to any class that sets display (QRSVP's lesson). */
+.meraf-blogger [hidden] {
+	display: none !important;
+}
+
+/*
+ * Cards fill the screen's width, as QRSVP's screens do (the owner, 16 Nov
+ * 2026: wide monitors and ordinary ones alike); prose inside keeps a
+ * readable measure.
+ */
+.meraf-blogger .mb-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	box-sizing: border-box;
+	color: #1d2327;
+	margin: 16px 0;
+	padding: 4px 20px 16px;
+}
+
+.meraf-blogger .mb-card > p,
+.meraf-blogger .mb-card > form > p:not(.mb-actions),
+.meraf-blogger .mb-card p.description {
+	max-width: 120ch;
+}
+
+.meraf-blogger .mb-card h2 {
+	margin-top: 16px;
+}
+
+.meraf-blogger .mb-card > h3,
+.meraf-blogger .mb-card form > h3 {
+	border-top: 1px solid #f0f0f1;
+	margin: 24px 0 0;
+	padding-top: 16px;
+}
+
+/* WordPress's settings tables inside a card. */
+.meraf-blogger .mb-form-table {
+	margin-top: 4px;
+}
+
+.meraf-blogger .mb-form-table th {
+	width: 210px;
+}
+
+.meraf-blogger .mb-form-table .description {
+	max-width: 120ch;
+}
+
+.meraf-blogger .mb-choice {
+	display: block;
+	margin: 2px 0 6px;
+}
+
+.meraf-blogger .mb-choice-help {
+	margin: -4px 0 8px 24px;
+}
+
+/* A field that belongs to the choice above it (a page or another address). */
+.meraf-blogger .mb-choice-field {
+	margin: 0 0 12px 24px;
+	min-width: 0;
+}
+
+.meraf-blogger .mb-choice-field .description {
+	margin-top: 4px;
+}
+
+/* Lists of check boxes: in columns when there's room. */
+.meraf-blogger .mb-check-list {
+	display: grid;
+	gap: 4px 16px;
+	grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
+	margin: 0;
+	min-width: 0;
+}
+
+.meraf-blogger .mb-check-list .mb-check {
+	margin: 2px 0;
+}
+
+.meraf-blogger .mb-weekday-grid {
+	max-width: 100%;
+	overflow-x: auto;
+}
+
+.meraf-blogger .mb-weekday-row {
+	margin: 2px 0;
+	white-space: nowrap;
+}
+
+.meraf-blogger .mb-weekday-row .mb-check {
+	display: inline-block;
+	margin: 0 12px 4px 0;
+}
+
+.meraf-blogger .mb-weekday-n {
+	display: inline-block;
+	font-weight: 600;
+	min-width: 5.5em;
+}
+
+/* This website's address, then a path typed after it. */
+.meraf-blogger .mb-path {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0;
+	max-width: 100%;
+}
+
+.meraf-blogger .mb-path-site {
+	background: #f0f0f1;
+	border: 1px solid #8c8f94;
+	border-radius: 4px 0 0 4px;
+	border-right: 0;
+	box-sizing: border-box;
+	color: #50575e;
+	font-family: Consolas, Monaco, monospace;
+	line-height: 2;
+	min-height: 30px;
+	overflow-wrap: anywhere;
+	padding: 0 8px;
+}
+
+.meraf-blogger .mb-path input {
+	border-radius: 0 4px 4px 0;
+	margin: 0;
+}
+
+.meraf-blogger input.mb-colour {
+	height: 32px;
+	padding: 2px;
+	width: 64px;
+}
+
+/* Notices, checks and states. */
+.meraf-blogger .mb-warning {
+	background: #fcf9e8;
+	border-left: 4px solid #dba617;
+	color: #1d2327;
+	margin: 12px 0;
+	padding: 4px 12px;
+}
+
+.meraf-blogger .mb-verified {
+	color: #007017;
+	font-weight: 600;
+}
+
+.meraf-blogger .mb-list {
+	list-style: disc;
+	margin-left: 1.5em;
+}
+
+.meraf-blogger .mb-checks,
+.meraf-blogger .mb-todo {
+	list-style: none;
+	margin: 12px 0;
+	padding: 0;
+}
+
+.meraf-blogger .mb-checks li,
+.meraf-blogger .mb-todo li {
+	margin: 0 0 12px;
+	padding-left: 28px;
+	position: relative;
+}
+
+.meraf-blogger .mb-checks .dashicons,
+.meraf-blogger .mb-todo .dashicons {
+	left: 0;
+	position: absolute;
+	top: 0;
+}
+
+.meraf-blogger .mb-todo .button {
+	margin-top: 6px;
+}
+
+.meraf-blogger .mb-ok .dashicons {
+	color: #007017;
+}
+
+.meraf-blogger .mb-bad .dashicons,
+.meraf-blogger .mb-bad strong {
+	color: #b32d2e;
+}
+
+.meraf-blogger .mb-fix {
+	color: #50575e;
+}
+
+.meraf-blogger .mb-badge {
+	border-radius: 10px;
+	font-size: 12px;
+	font-weight: 600;
+	margin-left: 6px;
+	padding: 2px 8px;
+	vertical-align: middle;
+	white-space: nowrap;
+}
+
+.meraf-blogger .mb-badge-on {
+	background: #edfaef;
+	color: #007017;
+}
+
+.meraf-blogger .mb-badge-off {
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+/*
+ * The Plans tab's plans (the owner, 19 Nov 2026): each a card that opens on
+ * a click, a tap or a key. Closed, only its head shows (the card's own
+ * padding moves into the head and the body, so the script can slide it
+ * between the two heights it measures).
+ */
+.meraf-blogger .mb-card.mb-plan {
+	padding-bottom: 0;
+	padding-top: 0;
+}
+
+.meraf-blogger .mb-plan > summary {
+	cursor: pointer;
+	display: grid;
+	gap: 4px 8px;
+	grid-template-columns: auto minmax(0, 1fr);
+	list-style: none;
+	padding: 14px 0;
+}
+
+.meraf-blogger .mb-plan > summary::-webkit-details-marker {
+	display: none;
+}
+
+.meraf-blogger .mb-plan > summary:focus-visible {
+	border-radius: 2px;
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.meraf-blogger .mb-plan > summary h2 {
+	grid-column: 2;
+	margin: 0;
+}
+
+.meraf-blogger .mb-plan > summary:hover h2 {
+	color: #2271b1;
+}
+
+.meraf-blogger .mb-plan-chevron {
+	grid-row: 1 / span 2;
+	margin-top: 2px;
+	transition: transform 0.2s ease;
+}
+
+.meraf-blogger .mb-plan[open] .mb-plan-chevron {
+	transform: rotate(90deg);
+}
+
+.meraf-blogger .mb-plan-meta {
+	color: #50575e;
+	grid-column: 2;
+	max-width: 120ch;
+}
+
+.meraf-blogger .mb-plan-body {
+	padding-bottom: 16px;
+}
+
+/* The calendar's own line is the head's edge. */
+.meraf-blogger .mb-plan-body > .mb-calendar-plan:first-child {
+	margin-top: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.meraf-blogger .mb-plan-chevron {
+		transition: none;
+	}
+}
+
+/* The setup steps. */
+.meraf-blogger .mb-steps {
+	margin-left: 1.5em;
+}
+
+.meraf-blogger .mb-steps > li {
+	margin-bottom: 20px;
+}
+
+.meraf-blogger .mb-steps h3 {
+	margin: 0 0 6px;
+}
+
+.meraf-blogger .mb-substeps {
+	list-style: lower-alpha;
+	margin-left: 1.5em;
+}
+
+/*
+ * Copy boxes: an address, a command or a prompt, in grey, wrapped to the
+ * card. A flex item never shrinks below its longest word without
+ * min-width: 0, and an address is one long word (QRSVP's lesson).
+ */
+.meraf-blogger .mb-copy {
+	align-items: flex-start;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 8px 0;
+}
+
+.meraf-blogger .mb-copy code {
+	background: #f0f0f1;
+	border-radius: 3px;
+	color: #1d2327;
+	flex: 1 1 280px;
+	min-width: 0;
+	overflow-wrap: anywhere;
+	padding: 6px 8px;
+}
+
+.meraf-blogger .mb-copy-block code {
+	display: block;
+	flex-basis: 100%;
+	line-height: 1.6;
+	max-height: 260px;
+	overflow: auto;
+	white-space: pre-wrap;
+}
+
+/* Rows: a text and its buttons, side by side when there's room. */
+.meraf-blogger .mb-row {
+	align-items: flex-start;
+	border-top: 1px solid #dcdcde;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	justify-content: space-between;
+	list-style: none;
+	margin: 0;
+	padding: 12px 0;
+}
+
+.meraf-blogger .mb-list .mb-row {
+	margin-left: -1.5em;
+}
+
+.meraf-blogger .mb-row-text {
+	flex: 1 1 320px;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.meraf-blogger .mb-row-actions {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.meraf-blogger .mb-row-actions form,
+.meraf-blogger .mb-row-actions .mb-actions {
+	margin: 0;
+}
+
+.meraf-blogger .mb-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 20px 0 8px;
+}
+
+.meraf-blogger .mb-problems {
+	color: #b32d2e;
+	list-style: disc;
+	margin: 6px 0 0 1.5em;
+}
+
+.meraf-blogger .mb-note {
+	display: inline-block;
+	margin-top: 4px;
+}
+
+.meraf-blogger .mb-connections {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.meraf-blogger .mb-connection {
+	align-items: center;
+	border-top: 1px solid #dcdcde;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	justify-content: space-between;
+	padding: 12px 0;
+}
+
+.meraf-blogger .mb-connection-text {
+	flex: 1 1 320px;
+	min-width: 0;
+}
+
+/* Slots: the time, the plan, what has happened, and what can be changed. */
+.meraf-blogger .mb-slots {
+	list-style: none;
+	margin: 8px 0 16px;
+	padding: 0;
+}
+
+.meraf-blogger .mb-slot {
+	align-items: baseline;
+	border-top: 1px solid #f0f0f1;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 12px;
+	padding: 8px 0;
+}
+
+.meraf-blogger .mb-slot > form,
+.meraf-blogger .mb-slot .mb-actions {
+	margin: 0;
+}
+
+.meraf-blogger .mb-slot-time {
+	font-weight: 600;
+	min-width: 12em;
+}
+
+.meraf-blogger .mb-slot-plan {
+	color: #50575e;
+}
+
+.meraf-blogger .mb-slot-state {
+	flex: 1 1 260px;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.meraf-blogger .mb-slot-open .mb-slot-state,
+.meraf-blogger .mb-slot-skipped .mb-slot-state {
+	color: #50575e;
+}
+
+/* When a slot beyond its plan's write ahead can be written: a line of its own. */
+.meraf-blogger .mb-slot-reach {
+	display: block;
+	margin-top: 2px;
+}
+
+.meraf-blogger .mb-slot-reserved .mb-slot-state {
+	color: #007017;
+}
+
+.meraf-blogger .mb-slot-note {
+	flex: 1 1 100%;
+}
+
+.meraf-blogger .mb-slot-edit {
+	flex: 1 1 100%;
+}
+
+.meraf-blogger .mb-slot-edit > summary {
+	color: #2271b1;
+	cursor: pointer;
+	display: inline-block;
+	text-decoration: underline;
+}
+
+.meraf-blogger .mb-slot-forms {
+	display: grid;
+	gap: 8px 24px;
+	grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+	margin: 8px 0 4px;
+}
+
+.meraf-blogger .mb-slot-form {
+	background: #f6f7f7;
+	border-radius: 4px;
+	min-width: 0;
+	padding: 4px 12px 8px;
+}
+
+.meraf-blogger .mb-slot-form h4 {
+	margin: 8px 0 4px;
+}
+
+/* A narrow box: each field under its label, whatever the screen. */
+.meraf-blogger .mb-slot-form .form-table th,
+.meraf-blogger .mb-slot-form .form-table td {
+	display: block;
+	padding: 4px 0;
+	width: auto;
+}
+
+.meraf-blogger .mb-slot-form .form-table input:not([type="date"]):not([type="time"]),
+.meraf-blogger .mb-slot-form .form-table textarea {
+	width: 100%;
+}
+
+.meraf-blogger .mb-slot-form .mb-actions {
+	margin: 8px 0 4px;
+}
+
+/* Proposals from Claude, read before they're accepted. */
+.meraf-blogger .mb-proposal {
+	background: #f6f7f7;
+	border-left: 4px solid #72aee6;
+	margin: 12px 0 20px;
+	padding: 4px 16px 12px;
+}
+
+.meraf-blogger .mb-proposal-text {
+	background: #fff;
+	color: #1d2327;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 13px;
+	line-height: 1.5;
+	margin: 0;
+	max-height: 420px;
+	overflow: auto;
+	overflow-wrap: anywhere;
+	padding: 8px 10px;
+	white-space: pre-wrap;
+}
+
+.meraf-blogger .mb-research {
+	margin: 8px 0 12px;
+}
+
+.meraf-blogger .mb-research > summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.meraf-blogger .mb-group-title {
+	margin: 20px 0 0;
+}
+
+.meraf-blogger .mb-question-remove th {
+	padding-top: 0;
+}
+
+.meraf-blogger .mb-question-remove td {
+	padding-top: 0;
+}
+
+/* "Generate with Claude" (or the provider chosen), and its modal. */
+.meraf-blogger .mb-generate {
+	margin: 12px 0 16px;
+}
+
+/* With another provider the button is a form's (1.5.0): no gap of its own. */
+.meraf-blogger .mb-generate-form {
+	margin: 0;
+}
+
+.meraf-blogger .mb-generate-error {
+	margin: 8px 0 0;
+}
+
+/* Centred whatever the button's height: WordPress makes it 40px on phones. */
+.meraf-blogger .mb-generate-button {
+	align-items: center;
+	display: inline-flex;
+	gap: 6px;
+}
+
+.meraf-blogger .mb-generate-button .dashicons {
+	margin-left: -2px;
+}
+
+/*
+ * WordPress 7.1 gives a button's icon the button's line height (1.9, for
+ * 38px) to centre it in an inline button; in these flex buttons its box is
+ * centred already, and the glyph drawn in that taller line sat 9px low.
+ */
+.meraf-blogger .mb-generate-button .dashicons,
+.meraf-blogger .mb-day-add-box > summary .dashicons {
+	line-height: 1;
+}
+
+.meraf-blogger .mb-generate-status {
+	margin-top: 6px;
+}
+
+/* Research again on a schedule (1.6.0): under a Generate button, and the Settings card's "Next". */
+.meraf-blogger .mb-generate-schedule {
+	margin-top: 6px;
+}
+
+.meraf-blogger .mb-dialog {
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	box-sizing: border-box;
+	color: #1d2327;
+	max-height: calc(100vh - 48px);
+	max-width: 680px;
+	overflow: auto;
+	padding: 4px 24px 16px;
+	width: calc(100% - 32px);
+}
+
+.meraf-blogger .mb-dialog::backdrop {
+	background: rgba(0, 0, 0, 0.55);
+}
+
+.meraf-blogger .mb-dialog ol {
+	margin-left: 1.5em;
+}
+
+/* The heading takes the focus only so the modal opens at its top; it's out of the tab order. */
+.meraf-blogger .mb-dialog h2:focus {
+	outline: none;
+}
+
+.meraf-blogger .mb-dialog-copy {
+	margin: 0 0 8px;
+}
+
+.meraf-blogger .mb-dialog-copy > summary {
+	color: #2271b1;
+	cursor: pointer;
+	display: inline-block;
+	text-decoration: underline;
+}
+
+/*
+ * The Dashboard's calendar. Each kind of slot has its colour, measured
+ * (WCAG 2, 16 Nov 2026) as a bar against the tiles (white, #f6f7f7 for
+ * other months, #f0f6fc for the chosen day; 3:1 needed): published
+ * #007017 5.79 or more, scheduled #2271b1 4.75, written but not scheduled
+ * #996800 4.45, Claude writing #7b40c4 5.72, planned #00757a 5.04, open
+ * and skipped #787c82 (outlined; skipped dashed) 3.86. A pin's text is
+ * #1d2327 on its kind's tint: 14.19 or more. Day numbers #1d2327 15.89,
+ * other months' #646970 5.15, today's white on #2271b1 5.17.
+ */
+.meraf-blogger .mb-kind-published {
+	--mb-kind: #007017;
+	--mb-tint: #edfaef;
+}
+
+.meraf-blogger .mb-kind-scheduled {
+	--mb-kind: #2271b1;
+	--mb-tint: #f0f6fc;
+}
+
+.meraf-blogger .mb-kind-waiting {
+	--mb-kind: #996800;
+	--mb-tint: #fcf9e8;
+}
+
+.meraf-blogger .mb-kind-writing {
+	--mb-kind: #7b40c4;
+	--mb-tint: #f5f0fc;
+}
+
+.meraf-blogger .mb-kind-planned {
+	--mb-kind: #00757a;
+	--mb-tint: #e7f5f5;
+}
+
+.meraf-blogger .mb-kind-open,
+.meraf-blogger .mb-kind-skipped {
+	--mb-kind: #787c82;
+	--mb-tint: #fff;
+}
+
+.meraf-blogger .mb-cal-head {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 16px;
+	justify-content: space-between;
+}
+
+.meraf-blogger .mb-cal-head h2,
+.meraf-blogger .mb-cal-head h3 {
+	margin: 16px 0 8px;
+}
+
+/* A plan's own calendar, inside its card under the plan's name. */
+.meraf-blogger .mb-calendar-plan {
+	border-top: 1px solid #f0f0f1;
+	margin-top: 12px;
+}
+
+.meraf-blogger .mb-calendar-plan .mb-cal-head h3 {
+	border-top: 0;
+	padding-top: 0;
+}
+
+/* The plan's own buttons, apart from the chosen day's. */
+.meraf-blogger .mb-calendar-plan + .mb-row-actions {
+	border-top: 1px solid #dcdcde;
+	margin-top: 16px;
+	padding-top: 12px;
+}
+
+.meraf-blogger .mb-cal-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 8px 0;
+}
+
+/* Tiles with 6px between them; the table reaches past the card's padding by as much. */
+.meraf-blogger .mb-cal {
+	border-collapse: separate;
+	border-spacing: 6px;
+	margin: 0 -6px;
+	table-layout: fixed;
+	width: calc(100% + 12px);
+}
+
+.meraf-blogger .mb-cal th {
+	color: #50575e;
+	font-size: 12px;
+	font-weight: 600;
+	padding: 0;
+	text-align: center;
+}
+
+.meraf-blogger .mb-cal abbr {
+	text-decoration: none;
+}
+
+.meraf-blogger .mb-wd-initial {
+	display: none;
+}
+
+.meraf-blogger .mb-cal td {
+	padding: 0;
+	vertical-align: top;
+}
+
+/* One height for every tile: a cell's own height is its tallest content's. */
+.meraf-blogger .mb-cal-link {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	box-sizing: border-box;
+	color: #1d2327;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	height: 112px;
+	overflow: hidden;
+	padding: 6px;
+	text-decoration: none;
+}
+
+.meraf-blogger .mb-cal-link:hover {
+	border-color: #2271b1;
+	color: #1d2327;
+}
+
+.meraf-blogger .mb-cal-other .mb-cal-link {
+	background: #f6f7f7;
+	color: #646970;
+}
+
+.meraf-blogger .mb-cal-chosen .mb-cal-link {
+	background: #f0f6fc;
+	border: 2px solid #2271b1;
+	padding: 5px;
+}
+
+.meraf-blogger .mb-cal-num {
+	align-self: flex-start;
+	border-radius: 12px;
+	font-weight: 600;
+	line-height: 24px;
+	min-width: 24px;
+	padding: 0 4px;
+	text-align: center;
+}
+
+.meraf-blogger .mb-cal-today .mb-cal-num {
+	background: #2271b1;
+	color: #fff;
+}
+
+.meraf-blogger .mb-pins {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	min-width: 0;
+}
+
+.meraf-blogger .mb-pin {
+	background: var(--mb-tint);
+	border-left: 4px solid var(--mb-kind);
+	border-radius: 3px;
+	color: #1d2327;
+	font-size: 12px;
+	line-height: 18px;
+	overflow: hidden;
+	padding: 0 4px;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.meraf-blogger .mb-pin.mb-kind-open,
+.meraf-blogger .mb-pin.mb-kind-skipped {
+	border: 1px solid var(--mb-kind);
+	border-left-width: 4px;
+}
+
+.meraf-blogger .mb-pin.mb-kind-skipped {
+	border-style: dashed;
+}
+
+.meraf-blogger .mb-pin-time {
+	font-weight: 600;
+}
+
+.meraf-blogger .mb-pin-more {
+	color: #50575e;
+	font-size: 12px;
+	line-height: 16px;
+	padding-left: 4px;
+}
+
+.meraf-blogger .mb-cal-legend {
+	color: #50575e;
+	display: flex;
+	flex-wrap: wrap;
+	font-size: 12px;
+	gap: 4px 16px;
+	list-style: none;
+	margin: 8px 0 0;
+	padding: 0;
+}
+
+.meraf-blogger .mb-cal-legend li {
+	margin: 0;
+}
+
+.meraf-blogger .mb-swatch {
+	background: var(--mb-kind);
+	border-radius: 3px;
+	box-sizing: border-box;
+	display: inline-block;
+	height: 12px;
+	margin-right: 6px;
+	vertical-align: -1px;
+	width: 12px;
+}
+
+.meraf-blogger .mb-swatch.mb-kind-open,
+.meraf-blogger .mb-swatch.mb-kind-skipped {
+	background: #fff;
+	border: 2px solid var(--mb-kind);
+}
+
+.meraf-blogger .mb-swatch.mb-kind-skipped {
+	border-style: dashed;
+}
+
+/* The chosen day's slots, each with its kind's bar. */
+.meraf-blogger .mb-days {
+	border-top: 1px solid #dcdcde;
+	margin-top: 16px;
+}
+
+.meraf-blogger .mb-day-title {
+	font-size: 1.15em;
+	margin: 16px 0 4px;
+}
+
+.meraf-blogger .mb-day-title:focus {
+	outline: none;
+}
+
+.meraf-blogger .mb-day .mb-slot {
+	box-shadow: inset 4px 0 0 var(--mb-kind, #dcdcde);
+	padding-left: 14px;
+}
+
+.meraf-blogger .mb-day .mb-slot-time {
+	min-width: 5.5em;
+}
+
+.meraf-blogger .mb-day-add {
+	margin: 12px 0 4px;
+}
+
+.meraf-blogger .mb-day-add-box > summary {
+	align-items: center;
+	display: inline-flex;
+	gap: 4px;
+}
+
+.meraf-blogger .mb-day-add-box > summary::-webkit-details-marker {
+	display: none;
+}
+
+.meraf-blogger .mb-day-add-box[open] > summary {
+	margin-bottom: 8px;
+}
+
+/* Tables scroll sideways in their own box rather than widen the page or
+   squeeze (owner, 19 Nov 2026). Every cell could break anywhere until then,
+   so on a phone the table shrank to the screen a few letters a column
+   ("Key / wor / d") and never scrolled. Now words stay whole, headings stay
+   on one line, and a column of names or sentences keeps room to read: a
+   table wider than its box sits at these minimums, so they are the phone's
+   layout. Sentences may still break anywhere, so an address in one never
+   makes its column as wide as itself. */
+.meraf-blogger .mb-table-wrap {
+	max-width: 100%;
+	overflow-x: auto;
+}
+
+.meraf-blogger .mb-table td,
+.meraf-blogger .mb-table th {
+	overflow-wrap: break-word;
+}
+
+.meraf-blogger .mb-table thead th {
+	white-space: nowrap;
+}
+
+.meraf-blogger .mb-table .mb-col-words {
+	min-width: 9em;
+}
+
+.meraf-blogger .mb-table .mb-col-text {
+	min-width: 16em;
+	overflow-wrap: anywhere;
+}
+
+.meraf-blogger .mb-search {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 8px 0 12px;
+}
+
+/* A list's pages (Keywords, Activity): the count, then each page in a box
+   big enough to tap on a phone, the current one marked. */
+.meraf-blogger .mb-pages {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 12px 0;
+}
+
+.meraf-blogger .mb-pages-count {
+	color: #50575e;
+	margin-right: 6px;
+}
+
+.meraf-blogger .mb-pages .page-numbers {
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+	display: inline-block;
+	line-height: 1.5;
+	min-width: 1.5em;
+	padding: 4px 8px;
+	text-align: center;
+	text-decoration: none;
+}
+
+.meraf-blogger .mb-pages .page-numbers.current {
+	background: #f0f0f1;
+	border-color: #8c8f94;
+	color: #1d2327;
+	font-weight: 600;
+}
+
+.meraf-blogger .mb-pages .page-numbers.dots {
+	border-color: transparent;
+}
+
+.meraf-blogger .mb-trouble dt {
+	font-weight: 600;
+	margin-top: 10px;
+}
+
+.meraf-blogger .mb-trouble dd {
+	color: #1d2327;
+	margin: 2px 0 0;
+}
+
+.meraf-blogger .mb-card-preview {
+	border: 1px solid #c3c4c7;
+	height: auto;
+	max-width: 100%;
+}
+
+.meraf-blogger .mb-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 0;
+}
+
+/* Phones (WordPress's own breakpoint): nothing wider than the screen. */
+@media screen and (max-width: 782px) {
+	.meraf-blogger .mb-card {
+		padding: 4px 14px 14px;
+	}
+
+	.meraf-blogger .mb-form-table th {
+		width: auto;
+	}
+
+	.meraf-blogger .mb-actions .button {
+		flex: 1 1 100%;
+		text-align: center;
+	}
+
+	.meraf-blogger .mb-tabs .nav-tab {
+		font-size: 13px;
+		margin-left: 0;
+		margin-right: 4px;
+	}
+
+	.meraf-blogger .mb-slot-time {
+		min-width: 0;
+	}
+
+	.meraf-blogger .mb-path-site {
+		border-radius: 4px 4px 0 0;
+		border-right: 1px solid #8c8f94;
+		border-bottom: 0;
+		flex: 1 1 100%;
+	}
+
+	.meraf-blogger .mb-path input {
+		border-radius: 0 0 4px 4px;
+	}
+
+	.meraf-blogger .mb-dialog {
+		padding: 4px 16px 12px;
+	}
+
+	.meraf-blogger .mb-cal {
+		border-spacing: 3px;
+		margin: 0 -3px;
+		width: calc(100% + 6px);
+	}
+
+	.meraf-blogger .mb-wd-abbr {
+		display: none;
+	}
+
+	.meraf-blogger .mb-wd-initial {
+		display: inline;
+	}
+
+	.meraf-blogger .mb-cal-link {
+		align-items: center;
+		height: 64px;
+		padding: 4px 3px;
+	}
+
+	.meraf-blogger .mb-cal-chosen .mb-cal-link {
+		padding: 3px 2px;
+	}
+
+	.meraf-blogger .mb-cal-num {
+		align-self: center;
+	}
+
+	.meraf-blogger .mb-pins {
+		gap: 2px;
+		width: 100%;
+	}
+
+	.meraf-blogger .mb-pin {
+		background: var(--mb-kind);
+		border: 0;
+		border-radius: 2px;
+		height: 5px;
+		padding: 0;
+	}
+
+	.meraf-blogger .mb-pin.mb-kind-open,
+	.meraf-blogger .mb-pin.mb-kind-skipped {
+		background: #fff;
+		border: 1px solid var(--mb-kind);
+	}
+
+	.meraf-blogger .mb-pin-time,
+	.meraf-blogger .mb-pin-text {
+		display: none;
+	}
+
+	.meraf-blogger .mb-pin-more {
+		font-size: 11px;
+		line-height: 12px;
+		padding: 0;
+		text-align: center;
+	}
+}

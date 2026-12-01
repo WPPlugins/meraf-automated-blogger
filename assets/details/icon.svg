@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="mab-icon-title">
+<title id="mab-icon-title">MERAF Automated Blogger</title>
+<style>
+.mab-line{transform-box:fill-box;transform-origin:0 50%}
+.mab-l0{animation:mab-l0 8s infinite}
+.mab-l1{animation:mab-l1 8s infinite}
+.mab-l2{animation:mab-l2 8s infinite}
+.mab-l3{animation:mab-l3 8s infinite}
+.mab-l4{animation:mab-l4 8s infinite}
+.mab-pic{animation:mab-pic 8s infinite}
+.mab-sun{animation:mab-sun 8s infinite}
+.mab-nib{transform:translate(258px,378px);animation:mab-nib 8s infinite}
+.mab-hand{transform-box:view-box;transform-origin:380px 392px;animation:mab-hand 8s infinite}
+.mab-badge{transform-box:view-box;transform-origin:380px 392px;animation:mab-pop 8s infinite}
+.mab-star{transform-box:fill-box;transform-origin:center}
+.mab-s1{animation:mab-twinkle 8s infinite}
+.mab-s2{animation:mab-twinkle 8s -.45s infinite}
+.mab-ripple{opacity:0;transform-box:view-box;transform-origin:380px 392px;animation:mab-ripple 8s infinite}
+@keyframes mab-l0{0%,5%{transform:scaleX(1)}10%,12%{transform:scaleX(0);animation-timing-function:linear}22%,100%{transform:scaleX(1)}}
+@keyframes mab-l1{0%,5%{transform:scaleX(1)}10%,23.5%{transform:scaleX(0);animation-timing-function:linear}31%,100%{transform:scaleX(1)}}
+@keyframes mab-l2{0%,5%{transform:scaleX(1)}10%,32.5%{transform:scaleX(0);animation-timing-function:linear}40%,100%{transform:scaleX(1)}}
+@keyframes mab-l3{0%,5%{transform:scaleX(1)}10%,41.5%{transform:scaleX(0);animation-timing-function:linear}49%,100%{transform:scaleX(1)}}
+@keyframes mab-l4{0%,5%{transform:scaleX(1)}10%,50.5%{transform:scaleX(0);animation-timing-function:linear}56%,100%{transform:scaleX(1)}}
+@keyframes mab-pic{0%,5%{opacity:1}10%,57%{opacity:0}63%,100%{opacity:1}}
+@keyframes mab-sun{0%,57%{transform:translateY(18px)}64%,100%{transform:translateY(0)}}
+@keyframes mab-nib{
+0%,5%{transform:translate(258px,378px)}
+11%,12%{transform:translate(128px,234px);animation-timing-function:linear}
+22%{transform:translate(308px,234px)}
+23.5%{transform:translate(128px,270px);animation-timing-function:linear}
+31%{transform:translate(344px,270px)}
+32.5%{transform:translate(128px,306px);animation-timing-function:linear}
+40%{transform:translate(328px,306px)}
+41.5%{transform:translate(128px,342px);animation-timing-function:linear}
+49%{transform:translate(308px,342px)}
+50.5%{transform:translate(128px,378px);animation-timing-function:linear}
+56%,100%{transform:translate(258px,378px)}}
+@keyframes mab-hand{0%,64%{transform:rotate(0deg);animation-timing-function:cubic-bezier(.45,0,.3,1)}74%,100%{transform:rotate(360deg)}}
+@keyframes mab-pop{0%,73%{transform:scale(1);animation-timing-function:cubic-bezier(.3,0,.3,1)}77%{transform:scale(1.09);animation-timing-function:cubic-bezier(.4,0,.4,1)}82%,100%{transform:scale(1)}}
+@keyframes mab-ripple{0%,74%{opacity:0;transform:scale(1.05);animation-timing-function:cubic-bezier(.2,.6,.3,1)}75.5%{opacity:.7}92%,100%{opacity:0;transform:scale(1.55)}}
+@keyframes mab-twinkle{0%,12%{transform:scale(1) rotate(0deg)}18%{transform:scale(.55) rotate(45deg)}24%{transform:scale(1) rotate(90deg)}30%{transform:scale(.55) rotate(135deg)}36%{transform:scale(1) rotate(180deg)}42%{transform:scale(.55) rotate(225deg)}48%,100%{transform:scale(1) rotate(270deg)}}
+@media (prefers-reduced-motion:reduce){.mab-l0,.mab-l1,.mab-l2,.mab-l3,.mab-l4,.mab-pic,.mab-sun,.mab-nib,.mab-hand,.mab-badge,.mab-ripple,.mab-s1,.mab-s2{animation:none}}
+</style>
+<defs>
+<clipPath id="mab-tile"><rect width="512" height="512" rx="104"/></clipPath>
+<clipPath id="mab-photo"><rect x="128" y="112" width="216" height="88" rx="12"/></clipPath>
+</defs>
+<rect width="512" height="512" rx="104" fill="#3a7a9d"/>
+<rect x="108" y="94" width="272" height="344" rx="26" fill="#2f6886"/>
+<rect x="100" y="84" width="272" height="344" rx="26" fill="#fff"/>
+<g fill="#eac961">
+<path class="mab-star mab-s1" d="M432 92Q432 132 472 132 432 132 432 172 432 132 392 132 432 132 432 92Z"/>
+<path class="mab-star mab-s2" d="M460 194Q460 212 478 212 460 212 460 230 460 212 442 212 460 212 460 194Z"/>
+</g>
+<g class="mab-pic">
+<rect x="128" y="112" width="216" height="88" rx="12" fill="#d6e6ef"/>
+<g clip-path="url(#mab-photo)">
+<circle class="mab-sun" cx="300" cy="142" r="15" fill="#eac961"/>
+<path d="M128 200 186 150 222 180 252 158 344 200z" fill="#8fb4c8"/>
+<path d="M128 200 168 172 208 200z M214 200 268 166 344 200z" fill="#3a7a9d"/>
+</g>
+</g>
+<g fill="#1f3f52"><rect class="mab-line mab-l0" x="128" y="224" width="180" height="20" rx="10"/></g>
+<g fill="#b4ccd9">
+<rect class="mab-line mab-l1" x="128" y="264" width="216" height="12" rx="6"/>
+<rect class="mab-line mab-l2" x="128" y="300" width="200" height="12" rx="6"/>
+<rect class="mab-line mab-l3" x="128" y="336" width="180" height="12" rx="6"/>
+<rect class="mab-line mab-l4" x="128" y="372" width="130" height="12" rx="6"/>
+</g>
+<g clip-path="url(#mab-tile)"><circle class="mab-ripple" cx="380" cy="392" r="80" fill="none" stroke="#eac961" stroke-width="7"/></g>
+<g class="mab-badge">
+<circle cx="380" cy="392" r="80" fill="#eac961" stroke="#3a7a9d" stroke-width="14"/>
+<g stroke="#1f3f52" stroke-linecap="round" fill="none">
+<path d="M380 330v12M380 442v12M318 392h12M430 392h12" stroke-width="8"/>
+<path d="M380 392 352 372" stroke-width="12"/>
+<path class="mab-hand" d="M380 392V346" stroke-width="10"/>
+</g>
+<circle cx="380" cy="392" r="10" fill="#1f3f52"/>
+</g>
+<g class="mab-nib"><g transform="rotate(40)">
+<path d="M0 0-22-58Q-25-67-20-74V-104H20V-74Q25-67 22-58Z" fill="#eac961" stroke="#1f3f52" stroke-width="7" stroke-linejoin="round"/>
+<path d="M0-6V-46" stroke="#1f3f52" stroke-width="6" stroke-linecap="round"/>
+<circle cy="-52" r="7" fill="#1f3f52"/>
+<path d="M-20-86H20" stroke="#1f3f52" stroke-width="6"/>
+</g></g>
+</svg>

@@ -1,0 +1,33 @@
+{
+	"name": "Events and venues",
+	"description": "Event organizers, venues, ticketing and event software: planning guides, checklists, templates and tips for the day itself.",
+	"tone": "Warm, plain and practical: someone who has run many events helping a reader plan theirs, calm about the details that go wrong.",
+	"point_of_view": "we_you",
+	"reading_level": "plain",
+	"article_types": [
+		"how_to",
+		"checklist",
+		"guide",
+		"list",
+		"faq",
+		"comparison"
+	],
+	"words": [
+		1200,
+		2000
+	],
+	"links": [
+		2,
+		6
+	],
+	"sources_min": 2,
+	"review_mode": "approve",
+	"review_locked": false,
+	"ai_line": false,
+	"cautions": [
+		"Rules that differ by country or venue (permits, alcohol, capacity, data protection) are general information with a source, and tell the reader to check locally.",
+		"Never promise an event will sell out, be safe or go smoothly; describe what helps.",
+		"Costs and timelines are ranges from sources, never a single invented figure."
+	],
+	"ideas": "Planning timelines, guest lists and invitations, registration and check-in on the day, seating, budgets, accessibility, volunteers and staff, what to do after the event, and templates people can copy."
+}

@@ -1,0 +1,33 @@
+{
+	"name": "Local business",
+	"description": "A business serving one town or area: local guides, its services explained and seasonal tips, linking to contact and booking.",
+	"tone": "Warm, local and down to earth: a trusted business in the neighbourhood talking to people nearby.",
+	"point_of_view": "we_you",
+	"reading_level": "plain",
+	"article_types": [
+		"local",
+		"how_to",
+		"faq",
+		"checklist",
+		"guide",
+		"list"
+	],
+	"words": [
+		800,
+		1500
+	],
+	"links": [
+		2,
+		5
+	],
+	"sources_min": 1,
+	"review_mode": "approve",
+	"review_locked": false,
+	"ai_line": false,
+	"cautions": [
+		"Name the town or area the facts give, in titles where it's natural; never claim to serve places the facts don't list.",
+		"Local facts (opening times, rules, prices, events) need a current source; leave out anything you can't confirm.",
+		"Never invent customer stories, reviews or before-and-after results."
+	],
+	"ideas": "The services explained in plain words, what a job costs and how long it takes (from the facts), seasonal tips for the area, local guides connected to the business, and questions customers ask before booking."
+}

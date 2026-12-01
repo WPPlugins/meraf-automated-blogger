@@ -1,0 +1,32 @@
+{
+	"name": "Education and courses",
+	"description": "Schools, tutors and course creators: explainers, study guides and glossaries.",
+	"tone": "Patient, encouraging and precise: a good teacher who explains one step at a time and checks understanding.",
+	"point_of_view": "we_you",
+	"reading_level": "plain",
+	"article_types": [
+		"guide",
+		"how_to",
+		"glossary",
+		"faq",
+		"checklist",
+		"list"
+	],
+	"words": [
+		1000,
+		2000
+	],
+	"links": [
+		2,
+		5
+	],
+	"sources_min": 2,
+	"review_mode": "approve",
+	"review_locked": false,
+	"ai_line": false,
+	"cautions": [
+		"Explanations must be correct for the level the facts give; cite a textbook, standard or official source for definitions and rules.",
+		"Exam dates, fees and requirements change: cite the official source and its date."
+	],
+	"ideas": "Explainers for the topics the courses teach, study guides and plans, glossaries, worked examples, and questions learners ask before they enrol."
+}

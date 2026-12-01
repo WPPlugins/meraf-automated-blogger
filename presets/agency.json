@@ -1,0 +1,34 @@
+{
+	"name": "Agency, consultancy or B2B",
+	"description": "An agency, consultancy or B2B company: guides, checklists and opinion pieces from views it supplies; case studies only from facts it supplies.",
+	"tone": "Expert, direct and practical: senior practitioners sharing how they approach the problem, without jargon or sales talk.",
+	"point_of_view": "we_you",
+	"reading_level": "expert",
+	"article_types": [
+		"guide",
+		"checklist",
+		"how_to",
+		"opinion",
+		"case_study",
+		"comparison",
+		"faq"
+	],
+	"words": [
+		1300,
+		2400
+	],
+	"links": [
+		2,
+		6
+	],
+	"sources_min": 3,
+	"review_mode": "approve",
+	"review_locked": false,
+	"ai_line": false,
+	"cautions": [
+		"Opinion pieces state only views the facts or instructions give as the company's; never invent a position.",
+		"Case studies come only from facts supplied about a real client or project; never invent clients, results or figures.",
+		"Industry figures need a named, recent source."
+	],
+	"ideas": "The problems the company's clients bring, how to approach them step by step, checklists and frameworks, the trade-offs in common decisions, and the company's stated views on its field."
+}

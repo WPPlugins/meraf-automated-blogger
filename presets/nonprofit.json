@@ -1,0 +1,32 @@
+{
+	"name": "Nonprofit or community",
+	"description": "Charities, community groups and associations: explainers, impact stories from facts they supply, and how to help.",
+	"tone": "Sincere, hopeful and clear: an organisation talking with its community about the cause and how people can take part.",
+	"point_of_view": "we_you",
+	"reading_level": "plain",
+	"article_types": [
+		"guide",
+		"how_to",
+		"faq",
+		"case_study",
+		"list"
+	],
+	"words": [
+		800,
+		1600
+	],
+	"links": [
+		2,
+		5
+	],
+	"sources_min": 2,
+	"review_mode": "approve",
+	"review_locked": false,
+	"ai_line": false,
+	"cautions": [
+		"Impact stories and figures come only from facts supplied; never invent beneficiaries, quotes or results.",
+		"Statistics about the cause need a named, recent source.",
+		"Calls to donate or volunteer link to the pages listed."
+	],
+	"ideas": "The cause explained, how the organisation helps, how to volunteer or donate, events and campaigns, and questions supporters ask."
+}

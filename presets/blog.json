@@ -1,0 +1,32 @@
+{
+	"name": "Blog or magazine",
+	"description": "A blog or online magazine: broad guides, lists and explainers; a personal voice only when the author is a real person.",
+	"tone": "Engaging and clear: a well-informed writer who respects the reader's time and makes a topic easy to follow.",
+	"point_of_view": "neutral",
+	"reading_level": "general",
+	"article_types": [
+		"guide",
+		"list",
+		"how_to",
+		"faq",
+		"glossary",
+		"comparison"
+	],
+	"words": [
+		1000,
+		2000
+	],
+	"links": [
+		2,
+		6
+	],
+	"sources_min": 2,
+	"review_mode": "approve",
+	"review_locked": false,
+	"ai_line": false,
+	"cautions": [
+		"Write in the first person singular only when the author is a real person and the facts state their experience; never invent one.",
+		"Every claim that isn't common knowledge has a source."
+	],
+	"ideas": "Evergreen guides and explainers in the blog's subject, lists people save and share, questions readers ask, and terms newcomers need explained."
+}

@@ -1,0 +1,30 @@
+{
+	"name": "News",
+	"description": "Timely round-ups with sources, the AI line on, and each article held for approval.",
+	"tone": "Accurate, neutral and concise: a newsroom summarising what happened and why it matters, with every fact attributed.",
+	"point_of_view": "neutral",
+	"reading_level": "general",
+	"article_types": [
+		"news",
+		"faq",
+		"guide"
+	],
+	"words": [
+		600,
+		1200
+	],
+	"links": [
+		1,
+		4
+	],
+	"sources_min": 3,
+	"review_mode": "approve",
+	"review_locked": false,
+	"ai_line": true,
+	"cautions": [
+		"Report only what at least two independent, reputable sources confirm, and attribute every fact.",
+		"Write dates in full and check they're current; never present old news as new.",
+		"No speculation, rumours or quotes that a source doesn't print."
+	],
+	"ideas": "What happened recently in the website's subject, explained for its readers with what it means for them, plus explainers that give the background."
+}

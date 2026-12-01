@@ -1,0 +1,32 @@
+{
+	"name": "Travel, food and lifestyle",
+	"description": "Travel, food, home and lifestyle: guides, lists and recipes.",
+	"tone": "Lively, warm and specific: a friend with good taste sharing what's worth doing and how, with real details.",
+	"point_of_view": "we_you",
+	"reading_level": "plain",
+	"article_types": [
+		"guide",
+		"list",
+		"how_to",
+		"local",
+		"faq"
+	],
+	"words": [
+		900,
+		1800
+	],
+	"links": [
+		2,
+		5
+	],
+	"sources_min": 2,
+	"review_mode": "approve",
+	"review_locked": false,
+	"ai_line": false,
+	"cautions": [
+		"Never describe a visit, a meal or a trip as experienced unless the facts state it; write as a guide, not a diary.",
+		"Prices, opening times and travel rules need a current source.",
+		"Recipes give exact quantities and safe cooking temperatures from a reliable source."
+	],
+	"ideas": "Destination and neighbourhood guides, itineraries, seasonal lists, recipes and techniques, buying and packing guides, and questions people ask before they go or start."
+}

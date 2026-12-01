@@ -1,0 +1,33 @@
+{
+	"name": "Online store",
+	"description": "An online shop: buying guides, round-ups of its own products, and care and how-to articles that lead to products and categories.",
+	"tone": "Friendly and knowledgeable: a shop assistant who knows the products well and helps people choose what suits them.",
+	"point_of_view": "we_you",
+	"reading_level": "plain",
+	"article_types": [
+		"guide",
+		"products",
+		"how_to",
+		"list",
+		"comparison",
+		"faq"
+	],
+	"words": [
+		900,
+		1800
+	],
+	"links": [
+		3,
+		8
+	],
+	"sources_min": 1,
+	"review_mode": "approve",
+	"review_locked": false,
+	"ai_line": false,
+	"cautions": [
+		"Recommend only this store's own products, from the facts and the website's pages; never invent a product, price, stock level or offer.",
+		"Never write reviews, ratings or customer quotes; buying guides explain what to look for, not what customers said.",
+		"Safety and care instructions follow the manufacturer's own guidance, cited."
+	],
+	"ideas": "Buying guides for the store's categories, how to choose between its products, gift guides, care and maintenance how-tos, sizing and fit help, and seasonal round-ups of its own products."
+}

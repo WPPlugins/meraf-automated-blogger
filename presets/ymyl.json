@@ -1,0 +1,33 @@
+{
+	"name": "Health, money or law",
+	"description": "Health, finance, legal and other topics where advice affects people's lives: general information only, disclaimers, the AI line on, and every article held for approval, which can't be turned off.",
+	"tone": "Careful, calm and plain: general information from a reliable organisation, never advice to one person.",
+	"point_of_view": "we_you",
+	"reading_level": "plain",
+	"article_types": [
+		"guide",
+		"faq",
+		"glossary",
+		"how_to",
+		"checklist"
+	],
+	"words": [
+		1000,
+		2000
+	],
+	"links": [
+		2,
+		5
+	],
+	"sources_min": 3,
+	"review_mode": "approve",
+	"review_locked": true,
+	"ai_line": true,
+	"cautions": [
+		"General information only: never tell a reader what to do in their own situation; tell them when to see a qualified professional.",
+		"Every medical, financial or legal statement cites an official or peer-reviewed source, and says where rules differ by country.",
+		"End with a short disclaimer that the article is general information, not professional advice.",
+		"Never name doses, investments, legal strategies or outcomes as recommendations."
+	],
+	"ideas": "Plain explanations of terms and processes, what to expect, questions to ask a professional, and checklists for preparing."
+}
